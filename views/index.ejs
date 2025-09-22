@@ -1,12 +1,128 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <title>Recipes API</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    main {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      color: #4CAF50;
+    }
+    code {
+      background: #eee;
+      padding: 0.3rem 0.5rem;
+      border-radius: 4px;
+    }
+    .endpoint {
+      background: white;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    pre {
+      background: #f4f4f4;
+      padding: 1rem;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      background: #eee;
+    }
+  </style>
 </head>
 <body>
-  <h1>Recipes API</h1>
-  <p>GET /api/recipes — list recipes</p>
-  <p>Use Postman to test the API.</p>
+  <header>
+    <h1>🍲 Recipes CRUD API</h1>
+    <p>Welcome! Use the endpoints below to interact with the Recipes API.</p>
+  </header>
+  <main>
+    <section class="endpoint">
+      <h2>Get All Recipes</h2>
+      <p><strong>Method:</strong> <code>GET</code></p>
+      <p><strong>Endpoint:</strong> <code>/api/recipes</code></p>
+    </section>
+
+    <section class="endpoint">
+      <h2>Get Recipe by ID</h2>
+      <p><strong>Method:</strong> <code>GET</code></p>
+      <p><strong>Endpoint:</strong> <code>/api/recipes/:id</code></p>
+    </section>
+
+    <section class="endpoint">
+      <h2>Create Recipe</h2>
+      <p><strong>Method:</strong> <code>POST</code></p>
+      <p><strong>Endpoint:</strong> <code>/api/recipes</code></p>
+      <p><strong>Sample Body (JSON):</strong></p>
+
+      <h3>Example 1: Classic Pancakes</h3>
+      <pre>{
+  "title": "Classic Pancakes",
+  "description": "Fluffy and delicious breakfast pancakes",
+  "ingredients": [
+    {"name": "Flour", "quantity": "2 cups"},
+    {"name": "Milk", "quantity": "1.5 cups"},
+    {"name": "Egg", "quantity": "1"}
+  ],
+  "steps": ["Mix dry ingredients", "Add wet ingredients and whisk", "Cook on skillet until golden"],
+  "prepTimeMins": 10,
+  "cookTimeMins": 15,
+  "servings": 4,
+  "tags": ["breakfast", "easy"]
+}</pre>
+
+      <h3>Example 2: Spaghetti Bolognese</h3>
+      <pre>{
+  "title": "Spaghetti Bolognese",
+  "description": "A classic Italian pasta dish with rich meat sauce",
+  "ingredients": [
+    {"name": "Spaghetti", "quantity": "200g"},
+    {"name": "Ground Beef", "quantity": "250g"},
+    {"name": "Tomato Sauce", "quantity": "1 cup"}
+  ],
+  "steps": ["Boil pasta", "Cook beef until browned", "Add tomato sauce and simmer", "Combine with pasta"],
+  "prepTimeMins": 15,
+  "cookTimeMins": 30,
+  "servings": 2,
+  "tags": ["dinner", "italian"]
+}</pre>
+    </section>
+
+    <section class="endpoint">
+      <h2>Update Recipe</h2>
+      <p><strong>Method:</strong> <code>PUT</code></p>
+      <p><strong>Endpoint:</strong> <code>/api/recipes/:id</code></p>
+    </section>
+
+    <section class="endpoint">
+      <h2>Delete Recipe</h2>
+      <p><strong>Method:</strong> <code>DELETE</code></p>
+      <p><strong>Endpoint:</strong> <code>/api/recipes/:id</code></p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 Recipes CRUD API</p>
+  </footer>
 </body>
 </html>
